@@ -812,3 +812,114 @@
     
 //     return 0;
 // }
+
+// matrix 
+
+
+// int main(){
+
+
+    //int arr[5]= {1,2,3,4,5}; //single dimention array
+
+
+    // int arr[5] = {1,2,3,4,5};
+
+    // arr[0] => 1;
+    // arr[1] => 2;
+
+
+    // int arr[3][3];
+    // int arr2[3][3];
+
+    // arr[0][0] + arr2[0][0] => 5 
+    // arr[0][1] + arr2[0][1] => 13
+
+
+
+    // printf("Enter your first matrix elements : ");
+    // for(int i = 0; i < 3; i++){
+    //     for(int j = 0; j < 3; j++){
+    //         scanf("%d", &arr[i][j]);
+    //     }
+    // }
+
+
+    // for(int i = 0; i < 3; i++){
+    //     for(int j = 0; j < 3; j++){
+    //         printf("%d", arr[i][j]);
+    //     }
+    //     printf("\n");
+    // }
+
+
+
+    // printf("Enter your second metrix elements : ");
+    // for(int i = 0; i < 3; i++){
+    //     for(int j = 0; j < 3; j++){
+    //         scanf("%d", &arr2[i][j]);
+    //     }
+    // }
+
+
+    // printf("\n");
+    // for(int i = 0; i < 3; i++){
+    //     for(int j = 0; j < 3; j++){
+    //         printf("%d", arr2[i][j]);
+    //     }
+    //     printf("\n");
+    // }
+
+
+    // printf("matrix add : ");
+    // printf("\n");
+
+    // for(int i = 0; i < 3; i++){
+    //     for(int j =0; j < 3; j++){
+    //         printf("%d", arr[i][j]+ arr2[i][j]);
+    //     }
+    //     printf("\n");
+    // }
+
+
+
+    // printf("%d", arr[0]);
+
+    // arr2[0] => 1
+
+
+
+
+    // for(int i = 0; i <2; i++){
+    //     for(int j = 0; j < 4; j++){
+    //         printf("%d", arr[])
+    //     }
+    // }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    // for(int i = 0; i < 5; i++){
+    //     printf("%d", arr[i]);
+    // }
+
+
+    // for(int i =0; i<5; i++){
+    //     for(int j =0; j<5; j++){
+    //         printf("*");
+    //     }
+    //     // printf("\n");
+    // }
+//     return 0;
+// }
