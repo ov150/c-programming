@@ -29,12 +29,21 @@ int main(){
         for(int j = 0; j < 3; j++){
             // matrix1[i][j]+ matrix2[i][j]
             // matrix1[i][j] - matrix2[i][j]
-
-            for(int k = 0; k > 3; k++){
-                multiplication[i][j] += matrix1[k][i] * matrix2[k][j];
+            multiplication[i][j] = 0;
+            for(int k = 0; k < 3; k++){
+                multiplication[i][j] += matrix1[i][k] * matrix2[k][j];
             }
         }
+    } 
+
+    for(int i = 0; i <3; i++){
+        for(int j = 0; j < 3; j++){
+            printf("%d", multiplication[i][j]);
+        }
+        printf("\n");
     }
+
+    // printf("%ls", multiplication);
 
     // for(int i =0; i < 3; i++){
     //     for(int j = 0; j < 3; j++){
@@ -66,9 +75,6 @@ int main(){
 
 
 
-    printf("\n");
-
-}
-return 0;
+    // printf("\n");
 
 }
